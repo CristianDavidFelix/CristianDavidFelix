@@ -10,6 +10,8 @@ _Ingeniero de software en Quito: automatizo procesos e integro sistemas con IA._
 
 **[KaraokeAI](https://github.com/CristianDavidFelix/karaoke-ai)**: a karaoke desktop app whose AI runs on your own computer. Demucs separates the vocals, Whisper syncs the lyrics word by word, and a pitch scorer grades you live. Electron, React, TypeScript, FastAPI, PyTorch.
 
+**[JPB · Card games](https://github.com/CristianDavidFelix/jpb-card-games)**: a Flutter mobile app with party card games, a custom neon deck drawn in code, and pure-Dart game logic covered by unit tests. Flutter, Dart.
+
 **[ProyectoPrestamos](https://github.com/CristianDavidFelix/ProyectoPrestamos)**: a loan management system split into microservices (users, loans, payments), with Docker and GitHub Actions pipelines. TypeScript.
 
 **[ProyectoSeguridad](https://github.com/CristianDavidFelix/ProyectoSeguridad)**: network intrusion detection in Python, covering packet capture, detection rules, alerts and reports through a web interface.
