@@ -12,9 +12,7 @@ _Ingeniero de software en Quito: automatizo procesos e integro sistemas con IA._
 
 **[JPB · Card games](https://github.com/CristianDavidFelix/jpb-card-games)**: a Flutter mobile app with party card games, a custom neon deck drawn in code, and pure-Dart game logic covered by unit tests. Flutter, Dart.
 
-**[ProyectoPrestamos](https://github.com/CristianDavidFelix/ProyectoPrestamos)**: a loan management system split into microservices (users, loans, payments), with Docker and GitHub Actions pipelines. TypeScript.
-
-**[ProyectoSeguridad](https://github.com/CristianDavidFelix/ProyectoSeguridad)**: network intrusion detection in Python, covering packet capture, detection rules, alerts and reports through a web interface.
+**[Loan management platform](https://github.com/CristianDavidFelix/ProyectoPrestamos)**: three Node.js microservices (users, loans, payments) with a database each, a Next.js front end, JWT auth and Docker Compose. Node.js, Express, PostgreSQL, Next.js.
 
 ## Stack
 
@@ -22,8 +20,8 @@ _Ingeniero de software en Quito: automatizo procesos e integro sistemas con IA._
 - **Automation:** n8n, Power Automate, Playwright
 - **AI:** LLM APIs, voice agents, Whisper, PyTorch
 - **Backend:** FastAPI, Node.js, Express, REST APIs
-- **Frontend and desktop:** React, Electron
-- **Tools:** Docker, Git, GitHub Actions, SQLite
+- **Frontend, mobile and desktop:** React, Next.js, Flutter, Electron
+- **Data and tools:** PostgreSQL, SQLite, Docker, Git, GitHub Actions
 
 ## Contact
 
